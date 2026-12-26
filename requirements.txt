@@ -1,0 +1,7 @@
+streamlit
+pytest
+presidio-analyzer 
+presidio-anonymizer
+spacy
+python-docx pypdf
+re
